@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    
+</head>
+
+<body>
+    <h1>Contact Me</h1>
+    <div class="info-item">
+        <div>
+            <h4>Location:</h4>
+            <p>Presentar Lagangilang Abra</p>
+        </div>
+
+        <div>
+            <h4>Email:</h4>
+            <p>jayzalvarade@gmail.com</p>
+        </div>
+
+        <div>
+            <h4>Call:</h4>
+            <p>09564921888</p>
+        </div>
+    </div>
+    <div class="container">
+  <form action="action_page.php">
+
+    <label for="fname">First Name</label>
+    <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+    <label for="lname">Last Name</label>
+    <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+    <label for="country">Country</label>
+    <select id="country" name="country">
+      <option value="australia">Australia</option>
+      <option value="canada">Canada</option>
+      <option value="usa">USA</option>
+    </select>
+
+    <label for="subject">Subject</label>
+    <textarea id="subject" name="subject" placeholder="Write something.." style="height:200px"></textarea>
+
+    <input type="submit" value="Submit">
+
+  </form>
+</div><!-- End Contact Form -->
+<div class="b1">
+    <a href="/">Back to Home</a>
+</div>
+    <ul class="social-links">
+        <a href="https://github.com/yourusername" target="_blank">🐙 GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank">💼 LinkedIn</a>
+        <a href="https://twitter.com/yourusername" target="_blank">🐦 Twitter</a>
+        <a href="https://facebook.com/yourusername" target="_blank">📘 Facebook</a>
+    </ul>
+
+    <footer id="footer" class="footer">
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong><span>My Portfolio</span></strong>. All Rights Reserved 2025
+            </div>
+            <div class="credits">
+                Designed by<a href="https://bootstrapmade.com/">ArtProduction</a>
+            </div>
+        </div>
+    </footer><!-- End Footer -->
+</body>
+
+</html>
